@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# se não quiser ignorar o package-lock.json, remova a linha abaixo
+package-lock.json
