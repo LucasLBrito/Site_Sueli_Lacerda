@@ -1,0 +1,286 @@
+/**
+ * Global Reset of all HTML Elements
+ *
+ * Resetting all of our HTML Elements ensures a smoother
+ * visual transition between browsers. If you don't believe me,
+ * try temporarily commenting out this block of code, then go
+ * and look at Mozilla versus Safari, both good browsers with
+ * a good implementation of CSS. The thing is, all browser CSS
+ * defaults are different and at the end of the day if visual
+ * consistency is what we're shooting for, then we need to
+ * make sure we're resetting all spacing elements.
+ *
+ */
+html,
+body {
+  border: 0;
+  font-family: "Helvetica-Neue", "Helvetica", Arial, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+div,
+span,
+object,
+iframe,
+img,
+table,
+caption,
+thead,
+tbody,
+tfoot,
+tr,
+tr,
+td,
+article,
+aside,
+canvas,
+details,
+figure,
+hgroup,
+menu,
+nav,
+footer,
+header,
+section,
+summary,
+mark,
+audio,
+video {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+address,
+cite,
+code,
+del,
+dfn,
+em,
+ins,
+q,
+samp,
+small,
+strong,
+sub,
+sup,
+b,
+i,
+hr,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+legend,
+label {
+  border: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  margin: 0;
+  padding: 0;
+}
+article,
+aside,
+canvas,
+figure,
+figure img,
+figcaption,
+hgroup,
+footer,
+header,
+nav,
+section,
+audio,
+video {
+  display: block;
+}
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+table caption,
+table th,
+table td {
+  text-align: left;
+  vertical-align: middle;
+}
+a img {
+  border: 0;
+}
+:focus {
+  outline: 0;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #E17055;
+}
+.navbar navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: #DFE6E9;
+  font-weight: bold;
+}
+.navbar .logo {
+  width: 150px;
+  height: 150px;
+}
+slideText {
+  padding: 2em;
+}
+slideText .titleStart {
+  font-size: 5em;
+  font-family: roboto, sans-serif;
+  font-weight: bolder;
+  text-align: center;
+  font-weight: bolder ;
+  font-size: 110px;
+}
+slideText .textStart {
+  font-size: 24px;
+  font-family: roboto, sans-serif;
+  text-align: center;
+}
+slideText .btnSTart {
+  background-color: #E17055;
+  border: none;
+  width: 600px;
+  height: 168px;
+  font-size: 64px;
+  cursor: pointer;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+.slideImg {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.cards {
+  display: flex;
+}
+.cards .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+.cards .card img {
+  width: 500px;
+  height: 750px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+}
+.cards .card h3 {
+  font-size: 48px;
+  font-family: roboto, sans-serif;
+  font-weight: bolder;
+  color: #2D3436;
+}
+.cards .card p {
+  font-size: 24px;
+  font-family: roboto, sans-serif;
+  color: #2D3436;
+  text-align: center;
+}
+.cards .card span {
+  font-size: 20px;
+  font-family: roboto, sans-serif;
+  color: #2D3436;
+  text-align: center;
+  font-weight: lighter;
+}
+.cards .card .btnCard {
+  background-color: #E17055;
+  border: none;
+  width: 300px;
+  height: 100px;
+  font-size: 32px;
+  cursor: pointer;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+.formContact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+.formContact h2 {
+  font-size: 48px;
+  font-family: roboto, sans-serif;
+  font-weight: bolder;
+  color: #2D3436;
+}
+.formContact input,
+.formContact textarea {
+  width: 600px;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: roboto, sans-serif;
+}
+.formContact .btnContact {
+  background-color: #E17055;
+  border: none;
+  width: 300px;
+  height: 100px;
+  font-size: 32px;
+  cursor: pointer;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+.footer {
+  background-color: #E17055;
+  color: #DFE6E9;
+  text-align: center;
+  padding: 20px;
+  font-family: roboto, sans-serif;
+}
+body {
+  background-color: #DFE6E9;
+  font-family: roboto, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #E17055;
+}
+header navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: #DFE6E9;
+  font-weight: bold;
+}
+header .logo {
+  width: 150px;
+  height: 150px;
+}
